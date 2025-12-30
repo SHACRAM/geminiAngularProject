@@ -1,0 +1,48 @@
+
+#sendMessageContainer{
+  display:flex;
+  background-color: #4a4a4a;
+  border-radius: 25px;
+  padding :5px;
+  width: 300px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#sendMessageContainer textarea{
+  border-radius: 25px;
+  width:90%;
+  height:50px;
+  border: none;
+  padding: 5px;
+  font-size: 18px;
+  outline:none;
+  background-color: #4a4a4a;
+  color: white;
+}
+
+#sendMessageContainer button {
+  background-color: #4a4a4a;
+  border: none;
+  padding:0;
+  width:fit-content;
+  height: fit-content;;
+}
+
+#imageSend{
+  width:30px;
+  height:30px;
+}
+#imageSend:hover{
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: transform 100ms ease-in-out;
+}
+
+
+#sendMessageContainer textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  font-style: italic;
+  opacity: 1;
+}
+
