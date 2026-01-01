@@ -1,26 +1,22 @@
 <div id="messageListContainer">
-  @if (isLoading()){
-    <div class="loaderContainer">
-      <div id="imageLoaderContainer">
-        <img src="images/geminiLogo.svg" alt="Logo de l'ia gemini" id="imageLoader">
-      </div>
-      <p id="textLoader">Chargement des messages...</p>
-    </div>
-  }
-  @else {
-    <div id="messageList">
+  <div id="messageList">
       @for (message of messages(); track message.id){
         @if (message){
           <div class="messageItemList" [class.user]= "message.role === 'user'" [class.assistant]= "message.role === 'assistant'">
             <app-message-item [message]= "message"></app-message-item>
           </div>
+          @if (isLoading()){
+            <div class="loaderContainer">
+              <div id="imageLoaderContainer">
+                <img src="images/geminiLogo.svg" alt="Logo de l'ia gemini" id="imageLoader">
+              </div>
+            </div>
+          }
         }
       } @empty {
           <p>Aucun message, commencez une conversation !</p>
         }
     </div>
-  }
-
 
 </div>
 

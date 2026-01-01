@@ -1,5 +1,5 @@
 <form (ngSubmit)="sendMessage()" id="sendMessageContainer">
-  <textarea (keydown)="handleKeyDown($event)" name="messageInput" id="messageInput" [(ngModel)]="newMessageText" placeholder="Votre message ..."></textarea>
+  <textarea (keydown)="handleKeyDown($event)" name="messageInput" id="messageInput" [(ngModel)]="newMessageText" placeholder="Votre message ..." [disabled]="isLoading()"></textarea>
   @if (newMessageText.length > 0){
     <button type="submit"><img id="imageSend" src="images/send.png" alt="Image du bouton envoyer le message"></button>
   }

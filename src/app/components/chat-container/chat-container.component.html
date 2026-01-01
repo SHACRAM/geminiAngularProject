@@ -1,6 +1,6 @@
 <section id="chatContainer">
   <app-message-list [messages]="messages()" [isLoading]="isLoading()"></app-message-list>
   <div id="messageInputContainer">
-      <app-message-input (sendMessageEvent)="handleSendMessage($any($event))"></app-message-input>
+      <app-message-input (sendMessageEvent)="handleSendMessage($any($event))" [isLoading]="isLoading()"></app-message-input>
     </div>
 </section>

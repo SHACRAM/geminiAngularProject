@@ -11,8 +11,8 @@
 
 #sendMessageContainer textarea{
   border-radius: 25px;
-  width:90%;
-  height:50px;
+  width:100%;
+  height:60px;
   border: none;
   padding: 5px;
   font-size: 18px;
@@ -46,3 +46,18 @@
   opacity: 1;
 }
 
+@media (min-width: 600px) {
+  #sendMessageContainer{
+    width: 600px;
+  }
+}
+
+@media (min-width: 1200px) {
+  #sendMessageContainer{
+    width: 1000px;
+  }
+
+  #sendMessageContainer textarea{
+    height:100px;
+  }
+}

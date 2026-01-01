@@ -1,21 +1,29 @@
 #messageListContainer{
   width: 100%;
-  height: 100vh;
+  height: 80%;
   display: flex;
   flex-direction: column;
   position: relative;
+  overflow-y: scroll; /* Force le scroll */
+  scrollbar-width: none;
+  position: relative;
+
 
 }
 #messageListContainer p{
   color:white;
 }
 
-.loderContainer{
+.loaderContainer{
+position: fixed;
 display: flex;
 flex-direction: column;
 align-items: center;
 justify-content: center;
 width : 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.3);
+z-index: 10;
 }
 
 #imageLoaderContainer{
@@ -53,7 +61,7 @@ width : 100%;
 .messageItemList {
   border-radius: 15px;
   padding: 10px 10px 5px 10px;
-  margin: 20px 0;
+  margin:20px 0;
   max-width: 70%;
   width: fit-content;
 }

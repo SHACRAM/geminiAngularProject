@@ -23,7 +23,7 @@ export class ChatContainerComponent {
   timestamp : new Date()
   }
   ]));
-  isLoading  = signal(false);
+  isLoading  = signal(true);
   messageCount : Signal<number> = computed(() => this.messages().length);
   private geminiService = inject(GeminiService);
 

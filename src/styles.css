@@ -4,8 +4,20 @@ html{
 }
 
 body{
+  box-sizing: border-box;
   background-color: black;
   margin:15px;
 }
 
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
 

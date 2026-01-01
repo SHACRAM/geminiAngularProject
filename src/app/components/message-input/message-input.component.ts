@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import {FormsModule} from '@angular/forms';
 import { NgModel } from '@angular/forms';
 import { output } from '@angular/core';
+import { input } from '@angular/core';
 
 @Component({
   selector: 'app-message-input',
@@ -11,6 +12,8 @@ import { output } from '@angular/core';
 })
 export class MessageInputComponent {
   newMessageText: string = '';
+  isLoading = input<boolean>(false);
+
 
   sendMessageEvent = output<string>();
 
