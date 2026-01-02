@@ -30,8 +30,13 @@ export class GeminiService {
         return response.candidates[0].content.parts[0].text;
       }),
       catchError(error =>{
-        console.error("Erreur lors de la communication avec l'api", error);
-        return throwError(()=> "Erreur de communication avec l'API")
+        if(error.status === 429){
+          console.error("Limite de quota atteinte pour l'API Gemini");
+          return throwError(()=> "Limite de quota atteinte pour l'API Gemini");
+        } else{
+          console.error("Erreur lors de la communication avec l'api", error);
+          return throwError(()=> "Erreur de communication avec l'API")
+        }
       })
     );  }
 }
